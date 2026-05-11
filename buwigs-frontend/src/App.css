@@ -42,23 +42,27 @@ body {
   font-size: 32px;
   font-weight: 400;
   color: #1a1a1a;
+  text-align: left;
 }
 
 .header-card p {
   font-size: 14px;
   color: #1a1a1a;
+  text-align: left;
 }
 
 .header-card span {
   font-size: 14px;
   color: #1a1a1a;
   word-break: break-all;
+  text-align: left;
 }
 
 .card label {
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 700;
   color: #1a1a1a;
+  text-align: left;
 }
 
 .card input {
